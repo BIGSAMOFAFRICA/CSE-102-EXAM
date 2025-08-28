@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Grade Evaluator</h2>
+    <input type="number" id="scoreInput" placeholder="Enter your score">
+    <button onclick="evaluateGrade()">Check Grade</button>
+    <p style="color: red;" id="gradeResult"></p>
+
+    <script>
+        function evaluateGrade() {
+            var score = parseFloat(document.getElementById('scoreInput').value);
+            var result = '';
+
+            if (score < 1.5) {
+                result = 'Fail';
+            } else if (score < 2.4) {
+                result = 'Third Class';
+            } else if (score < 3.5) {
+                result = 'Second Class Lower';
+            } else if (score < 4.5) {
+                result = 'Second Class Upper';
+            } else {
+                result = 'First Class ';
+            }
+
+            document.getElementById('gradeResult').textContent = result;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Fibonacci Sequence</h2>
+    <input type="number" id="fibonacciInput" placeholder="Enter a number">
+    <button onclick="generateFibonacci()">Generate</button>
+    <p style="color: purple;" id="fibonacciResult"></p>
+
+    <script>
+        function generateFibonacci(){
+            var number = document.getElementById('fibonacciInput').value
+            var fiboValue = [0,1]
+            for(var i=2; i<number;i++){
+                fiboValue[i] = fiboValue[i-1] + fiboValue[i-2]
+            }
+            document.getElementById('fibonacciResult').textContent = fiboValue;
+        }
+    </script>
+</body>
+</html>

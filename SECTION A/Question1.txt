@@ -1,0 +1,41 @@
+Arrays in programming is a data structure 
+that stores a collection of elements in which its always  has the same data type
+
+                       (II)
+Five common methods that can be used to manipulate them are 
+1.Sorting 
+2.Searching 
+3.Deleting
+4.Inserting
+5.Replacement 
+                        EXPLANATION
+1.Sorting 
+   This is used un order to arrange elements in an array e.g A-Z, Highest to lowest,lowest to highest
+2.Searching 
+This is used in finding an  specific element in an array
+3.Deleting
+  This is the act of removing an element inside an array
+4.Inserting
+ This is the act of adding a new element inside an array
+5.Replacement
+ Thi is the act of replacing an element by another element in an array
+        Examples are 
+
+   1. Sorting
+  let arr = [5, 2, 8, 1];
+  arr.sort()  [1, 2, 5, 8], [8, 5, 2, 1]
+
+  2. Searching
+  let index = arr.indexOf(5); 
+
+   3. Deleting
+  arr.splice(2, 1)
+
+   4. Inserting
+  arr.push(10)
+
+     5. Replacement
+  arr[0] = 99
+                
+
+                               
